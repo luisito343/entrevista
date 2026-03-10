@@ -1,0 +1,9 @@
+{
+  "task": [
+    {
+      "id": 1,
+      "title": "Nueva tarea 2",
+      "completed": false
+    }
+  ]
+}
